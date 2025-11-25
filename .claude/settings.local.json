@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git -C \"D:\\1\\summarizer.io\" config user.name \"jasuni69\")",
+      "Bash(git -C \"D:\\1\\summarizer.io\" config user.email:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
